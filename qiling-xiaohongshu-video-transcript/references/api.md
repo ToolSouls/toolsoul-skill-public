@@ -12,6 +12,12 @@
 | 内容类型 | `application/json` |
 | 调用方式 | 异步任务 |
 
+用户 Key 支持 `ql_` 当前格式（常见为 `ql_` 加 21 个字符，共 24 字符）和
+`qk_` 兼容格式。先运行 `key-status --verify`，通过一次不会计费的任务查询确认
+凭据真实可用。若用户已在当前对话提供 Key，只将其放入 `QILING_API_KEY` 或
+`TOOLSOUL_API_KEY` 环境变量；无浏览器环境的 Agent 也可通过
+`configure --from-stdin` 从管道保存 Key。不要输出密钥或用“缺少 Key”生成缺口说明。
+
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |

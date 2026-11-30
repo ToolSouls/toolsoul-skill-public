@@ -1,7 +1,7 @@
 ---
 name: qiling-zhihu-hot-search
 slug: qiling-zhihu-hot-search
-version: "1.0.4"
+version: "1.1.0"
 displayName: "知乎热搜查询｜知乎热点榜｜选题灵感 · 器灵AI"
 description: "知乎热搜查询｜知乎热点榜｜选题灵感，一个 Skill 直接接入 Agent。获取知乎当前搜索热点，用于选题判断和热点追踪。 它把查看知乎当前搜索热点、为知乎回答或文章寻找选题做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "知乎热搜查询｜知乎热点榜｜选题灵感，一个 Skill 直接接入 Agent。获取知乎当前搜索热点，用于选题判断和热点追踪。"
@@ -18,7 +18,7 @@ tags:
   - "内容趋势"
 metadata:
   author: "器灵"
-  version: "1.0.4"
+  version: "1.1.0"
   homepage: "https://toolsoul.daniu7.cn/"
   display_name: "知乎热搜查询｜知乎热点榜｜选题灵感 · 器灵AI"
   display_name_en: "ToolSoul Zhihu Hot Search"
@@ -77,7 +77,12 @@ metadata:
 ## 三步上手
 
 1. 在 SkillHub 安装 `qiling-zhihu-hot-search`。
-2. 注册或登录器灵账号，领取免费试用次数并完成 API Key 授权。
+2. 注册或登录器灵账号，领取免费试用次数并完成 API Key 授权。先运行 `key-status --verify` 自检：
+   支持 `ql_` 开头的当前 Key（常见为 24 字符）和 `qk_` 开头的兼容格式。
+   如果用户已在对话中提供 Key，只将它放入本次命令的 `QILING_API_KEY` 或
+   `TOOLSOUL_API_KEY` 环境变量。无浏览器环境可用
+   `configure --from-stdin` 从管道读取 Key；不要输出密钥。`configured=false`
+   时先索取完整 Key 或完成授权，不要提交任务，也不要把缺少 Key 当作最终交付。
 3. 对 Agent 说出你的平台、日期、关键词或链接，例如：
 
 ```text

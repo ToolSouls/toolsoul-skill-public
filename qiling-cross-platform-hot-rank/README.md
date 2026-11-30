@@ -32,7 +32,12 @@
 ## 三步上手
 
 1. 在 SkillHub 安装 `qiling-cross-platform-hot-rank`。
-2. 注册或登录器灵账号，领取免费试用次数并完成 API Key 授权。
+2. 注册或登录器灵账号，领取免费试用次数并完成 API Key 授权。先运行 `key-status --verify` 自检：
+   支持 `ql_` 开头的当前 Key（常见为 24 字符）和 `qk_` 开头的兼容格式。
+   如果用户已在对话中提供 Key，只将它放入本次命令的 `QILING_API_KEY` 或
+   `TOOLSOUL_API_KEY` 环境变量。无浏览器环境可用
+   `configure --from-stdin` 从管道读取 Key；不要输出密钥。`configured=false`
+   时先索取完整 Key 或完成授权，不要提交任务，也不要把缺少 Key 当作最终交付。
 3. 对 Agent 说出你的平台、日期、关键词或链接，例如：
 
 ```text

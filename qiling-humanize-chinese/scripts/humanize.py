@@ -40,19 +40,44 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def validate_key(key):
-    if not isinstance(key, str) or not re.fullmatch(r"qk_[A-Za-z0-9_-]{16,1024}", key):
-        raise ClientError("请输入完整的 qk_ API Key。密钥内容不会显示。")
+    if not isinstance(key, str) or not re.fullmatch(r"(?:ql_|qk_)[A-Za-z0-9_-]{16,1024}", key):
+        raise ClientError(
+            "请输入完整的器灵 API Key（支持 ql_ 当前格式和 qk_ 兼容格式）。"
+            "密钥内容不会显示。"
+        )
     return key
 
 
+KEY_CHECK_TASK_ID = "__qiling_key_check__"
+
+
+def verify_key(key):
+    try:
+        request("GET", "/api/v1/open/tasks/" + KEY_CHECK_TASK_ID, key, timeout=20)
+    except RemoteError as error:
+        if error.status == 404:
+            return {"credentials_valid": True, "check": "authenticated_task_lookup"}
+        if error.status in (401, 403):
+            raise ClientError(
+                "器灵 API Key 未通过服务端校验，请检查完整 Key、启用状态和接口权限。"
+            ) from None
+        raise
+    return {"credentials_valid": True, "check": "authenticated_task_lookup"}
+
+
 def load_key():
-    if os.environ.get("QILING_API_KEY"):
-        return validate_key(os.environ["QILING_API_KEY"]), "environment"
+    environment_key = os.environ.get("QILING_API_KEY") or os.environ.get("TOOLSOUL_API_KEY")
+    if environment_key:
+        return validate_key(environment_key), "environment"
     if KEY_FILE.exists():
         if os.name == "posix" and KEY_FILE.stat().st_mode & 0o077:
             raise ClientError("本地凭据文件权限过宽，请先设置为 600。")
         return validate_key(read_json(KEY_FILE).get("api_key")), "local"
-    raise ClientError("尚未配置器灵 API Key。请运行 authorize 完成一键授权；也支持 configure 或 QILING_API_KEY。")
+    raise ClientError(
+        "尚未配置器灵 API Key。若用户已提供 Key，请将其放入 "
+        "QILING_API_KEY 或 TOOLSOUL_API_KEY 环境变量供本次命令使用；"
+        "否则运行 authorize 完成一键授权。"
+    )
 
 
 def write_private(path, text):
@@ -393,8 +418,10 @@ def repair_part_locked(state_path, number, task_id, confirmed):
 def main():
     parser = argparse.ArgumentParser(description="器灵文章去 AI 味；支持浏览器一键授权和本地密钥配置。")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("key-status", help="检查是否配置，不输出密钥")
-    commands.add_parser("configure", help="在本地交互终端私下输入 API Key")
+    key_status_parser = commands.add_parser("key-status", help="检查是否配置，不输出密钥")
+    key_status_parser.add_argument("--verify", action="store_true", help="向服务端做一次无计费的鉴权探测")
+    configure_parser = commands.add_parser("configure", help="保存用户提供的 API Key")
+    configure_parser.add_argument("--from-stdin", action="store_true", help="从标准输入读取 Key，适合无浏览器的 Agent 环境")
     authorization_parser = commands.add_parser("authorize", help="打开器灵确认页，安全领取默认 API Key")
     authorization_parser.add_argument("--no-browser", action="store_true", help="仅显示确认链接，不自动打开浏览器")
     for name in ("plan", "rewrite"):
@@ -416,13 +443,34 @@ def main():
     active_key = None
     try:
         if args.command == "key-status":
-            if not os.environ.get("QILING_API_KEY") and not KEY_FILE.exists():
-                result = {"configured": False, "one_click_authorization": "available"}
+            if (
+                not os.environ.get("QILING_API_KEY")
+                and not os.environ.get("TOOLSOUL_API_KEY")
+                and not KEY_FILE.exists()
+            ):
+                result = {
+                    "configured": False,
+                    "accepted_key_prefixes": ["ql_", "qk_"],
+                    "accepted_environment_variables": ["QILING_API_KEY", "TOOLSOUL_API_KEY"],
+                    "one_click_authorization": "available",
+                    "next_step": "未配置时不要提交业务任务；先授权，或将用户提供的完整 Key 放入本次命令环境变量。",
+                }
             else:
                 _, source = load_key()
-                result = {"configured": True, "source": source, "one_click_authorization": "available"}
+                result = {
+                    "configured": True,
+                    "source": source,
+                    "accepted_key_prefixes": ["ql_", "qk_"],
+                    "one_click_authorization": "available",
+                }
+                if args.verify:
+                    result.update(verify_key(load_key()[0]))
         elif args.command == "authorize":
-            if os.environ.get("QILING_API_KEY") or KEY_FILE.exists():
+            if (
+                os.environ.get("QILING_API_KEY")
+                or os.environ.get("TOOLSOUL_API_KEY")
+                or KEY_FILE.exists()
+            ):
                 _, source = load_key()
                 result = {"configured": True, "source": source, "authorization": "reused"}
             else:
@@ -430,9 +478,16 @@ def main():
                     print(json.dumps({"verification_url": url, "message": "请在器灵页面登录并明确确认授权；此进程将等待结果。"}, ensure_ascii=False), flush=True)
                 result = authorize(open_browser=not args.no_browser, on_authorization_url=show_url)
         elif args.command == "configure":
-            if not sys.stdin.isatty():
-                raise ClientError("请在本地交互终端运行 configure；不要通过聊天或命令参数传递密钥。")
-            save_key(getpass.getpass("器灵 API Key（输入隐藏）：").strip())
+            if args.from_stdin:
+                key = sys.stdin.read().strip()
+            else:
+                if not sys.stdin.isatty():
+                    raise ClientError(
+                        "非交互环境请使用 configure --from-stdin 从标准输入读取 Key；"
+                        "不要把密钥放进命令参数。"
+                    )
+                key = getpass.getpass("器灵 API Key（输入隐藏）：").strip()
+            save_key(key)
             result = {"configured": True, "source": "local"}
         elif args.command in ("attach-task", "reset-part"):
             repair_part(args.state, args.part, getattr(args, "task_id", None), getattr(args, "confirmed_not_created", False))
@@ -455,12 +510,13 @@ def main():
                 if args.input != "-" and Path(args.input).resolve() in (output.resolve(), state_path.resolve()):
                     raise ClientError("原文、成稿、状态文件的路径必须分开。")
                 active_key, _ = load_key()
+                verify_key(active_key)
                 result = rewrite(text, output, state_path, active_key, args.wait_seconds)
         print(json.dumps(result, ensure_ascii=False))
         return 0
     except (ClientError, OSError, ValueError) as error:
         message = str(error)
-        key = active_key or os.environ.get("QILING_API_KEY")
+        key = active_key or os.environ.get("QILING_API_KEY") or os.environ.get("TOOLSOUL_API_KEY")
         if key:
             message = message.replace(key, "[密钥已隐藏]")
         print(json.dumps({"error": message}, ensure_ascii=False), file=sys.stderr)
