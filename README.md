@@ -1,14 +1,14 @@
 # ToolSoul 器灵AI Skills
 
-面向 AI Agent 与内容创作者的开源技能库，由 **ToolSoul 器灵AI** 维护，覆盖公众号写作、微信排版和器灵 API 自动化工作流。
+面向 AI Agent 与内容创作者的开源技能库，由 **ToolSoul 器灵AI** 维护。这里既有公众号深度写作与微信排版能力，也提供中文文章去 AI 味、热点榜单查询、短视频素材解析和多平台视频文案提取等器灵 API 工作流。
 
 本仓库提供以下可独立使用的 Skills：
 
 - **公众号深度写作**：从素材核验、标题策划、正文写作、去 AI 味，到配图、封面、排版和草稿确认。
 - **公众号自动排版**：把 Markdown、Word、PDF 或纯文本转换成可直接粘贴到微信公众号编辑器的 HTML。
-- **器灵 API Skills**：为器灵 API 目录中的 21 个接口各提供一个最佳可安装版本。
+- **器灵 API Skills**：为器灵 API 目录中的 21 个接口各提供一个最佳版本，直接覆盖热点查询、爆款研究、素材下载、视频转写和文章改写。
 
-适合用于公众号文章创作、AI 写作工作流、微信排版、内容改写、Markdown 转公众号 HTML、Word/PDF 转公众号、公众号封面与配图等场景。
+适合用于公众号文章创作、AI 写作工作流、微信排版、文章去 AI 味、知乎和微博热搜、跨平台爆款榜、公众号与小红书内容研究、抖音热门视频分析、短视频下载、B站/抖音/快手/视频号/小红书文案提取、Markdown 转公众号 HTML、Word/PDF 转公众号、封面与配图等场景。
 
 官网：[https://toolsoul.daniu7.cn](https://toolsoul.daniu7.cn)
 
@@ -20,6 +20,7 @@
 | --- | --- | --- | --- |
 | ToolSoul 器灵AI公众号深度写作 | [`wechat-article-workflow`](./wechat-article-workflow/) | 选题、素材整理、标题、写作、去 AI 味、配图、封面、预览、草稿确认 | `$wechat-article-workflow` |
 | ToolSoul 器灵AI公众号排版 | [`gzh-paiban-skill`](./gzh-paiban-skill/) | Markdown/Word/PDF/纯文本转公众号 HTML、自动排版、主题组件、自定义主题 | `$gzh-paiban-skill` |
+| ToolSoul 器灵AI API Skills | [21 个独立目录](./qiling-api-skills.json) | 文章去 AI 味、热点榜单、爆款研究、短视频下载、视频文案提取 | `$qiling-*` |
 
 ---
 
@@ -67,44 +68,44 @@
 
 ### 创作效率
 
-| Skill | 独立目录 |
-|---|---|
-| 中文文章去AI味｜降AI痕迹｜公众号文案改写 · 器灵AI | [qiling-humanize-chinese](./qiling-humanize-chinese/) |
-| 热点信息扩充｜选题调研｜新闻来源汇总 · 器灵AI | [qiling-hot-news-research](./qiling-hot-news-research/) |
+| Skill | 介绍 | 独立目录 |
+|---|---|---|
+| 中文文章去AI味｜降AI痕迹｜公众号文案改写 · 器灵AI | 为已有中文文章降低机械感，保留原文段落和换行，适合公众号、博客与营销文案。 | [qiling-humanize-chinese](./qiling-humanize-chinese/) |
+| 热点信息扩充｜选题调研｜新闻来源汇总 · 器灵AI | 按主题整理近期公开信息，返回去重后的热点概览、关键要点和来源。 | [qiling-hot-news-research](./qiling-hot-news-research/) |
 
 ### 视频下载
 
-| Skill | 独立目录 |
-|---|---|
-| 短视频下载器｜抖音视频解析｜小红书图文下载 · 器灵AI | [qiling-short-video-downloader](./qiling-short-video-downloader/) |
+| Skill | 介绍 | 独立目录 |
+|---|---|---|
+| 短视频下载器｜抖音视频解析｜小红书图文下载 · 器灵AI | 解析公开短视频或图文链接，返回媒体直链、图片链接、封面和标题。 | [qiling-short-video-downloader](./qiling-short-video-downloader/) |
 
 ### 爆款内容
 
-| Skill | 独立目录 |
-|---|---|
-| 知乎热搜查询｜知乎热点榜｜选题灵感 · 器灵AI | [qiling-zhihu-hot-search](./qiling-zhihu-hot-search/) |
-| 微博热搜查询｜微博实时热榜｜社媒选题 · 器灵AI | [qiling-weibo-hot-search](./qiling-weibo-hot-search/) |
-| 跨平台热点榜｜全网热搜查询｜多平台选题 · 器灵AI | [qiling-cross-platform-hot-rank](./qiling-cross-platform-hot-rank/) |
-| 公众号阅读增长榜｜公众号爆文查询｜选题分析 · 器灵AI | [qiling-wechat-reading-growth-rank](./qiling-wechat-reading-growth-rank/) |
-| 公众号原创爆款榜｜原创文章榜单｜爆款选题 · 器灵AI | [qiling-wechat-original-viral-rank](./qiling-wechat-original-viral-rank/) |
-| 公众号10W+文章｜十万加爆文库｜选题对标 · 器灵AI | [qiling-wechat-10w-plus-articles](./qiling-wechat-10w-plus-articles/) |
-| 小红书爆款笔记洞察｜小红书选题｜笔记互动分析 · 器灵AI | [qiling-xiaohongshu-viral-note-insights](./qiling-xiaohongshu-viral-note-insights/) |
-| 小红书七日爆款榜｜小红书周榜｜爆款笔记 · 器灵AI | [qiling-xiaohongshu-weekly-viral-notes](./qiling-xiaohongshu-weekly-viral-notes/) |
-| 小红书黑马爆文榜｜低粉爆文｜账号增长 · 器灵AI | [qiling-xiaohongshu-dark-horse-notes](./qiling-xiaohongshu-dark-horse-notes/) |
-| 小红书每日爆款榜｜小红书日榜｜笔记选题 · 器灵AI | [qiling-xiaohongshu-daily-viral-notes](./qiling-xiaohongshu-daily-viral-notes/) |
-| 抖音每日点赞飙升榜｜抖音日榜｜短视频选题 · 器灵AI | [qiling-douyin-daily-like-surge](./qiling-douyin-daily-like-surge/) |
-| 抖音七日点赞飙升榜｜抖音周榜｜短视频复盘 · 器灵AI | [qiling-douyin-weekly-like-surge](./qiling-douyin-weekly-like-surge/) |
-| 抖音每日热门作品榜｜抖音热门视频｜分类榜单 · 器灵AI | [qiling-douyin-daily-popular-videos](./qiling-douyin-daily-popular-videos/) |
+| Skill | 介绍 | 独立目录 |
+|---|---|---|
+| 知乎热搜查询｜知乎热点榜｜选题灵感 · 器灵AI | 获取知乎当前搜索热点和榜单，把热搜快速转成文章或回答选题。 | [qiling-zhihu-hot-search](./qiling-zhihu-hot-search/) |
+| 微博热搜查询｜微博实时热榜｜社媒选题 · 器灵AI | 获取微博实时热搜、热度和话题线索，适合新闻观察与社媒选题。 | [qiling-weibo-hot-search](./qiling-weibo-hot-search/) |
+| 跨平台热点榜｜全网热搜查询｜多平台选题 · 器灵AI | 按平台和日期查询八个平台热点，快速比较跨平台公共话题。 | [qiling-cross-platform-hot-rank](./qiling-cross-platform-hot-rank/) |
+| 公众号阅读增长榜｜公众号爆文查询｜选题分析 · 器灵AI | 按日期查询公众号阅读增长榜，发现近期表现突出的文章和账号。 | [qiling-wechat-reading-growth-rank](./qiling-wechat-reading-growth-rank/) |
+| 公众号原创爆款榜｜原创文章榜单｜爆款选题 · 器灵AI | 按分类和日期获取公众号原创爆款，用于选题拆解和内容研究。 | [qiling-wechat-original-viral-rank](./qiling-wechat-original-viral-rank/) |
+| 公众号10W+文章｜十万加爆文库｜选题对标 · 器灵AI | 查找公众号十万加阅读文章，快速建立标题和内容对标样本。 | [qiling-wechat-10w-plus-articles](./qiling-wechat-10w-plus-articles/) |
+| 小红书爆款笔记洞察｜小红书选题｜笔记互动分析 · 器灵AI | 按关键词、日期和互动数据研究爆款笔记，形成可执行选题线索。 | [qiling-xiaohongshu-viral-note-insights](./qiling-xiaohongshu-viral-note-insights/) |
+| 小红书七日爆款榜｜小红书周榜｜爆款笔记 · 器灵AI | 查询近七日爆款笔记，用于周度内容复盘和下一轮选题。 | [qiling-xiaohongshu-weekly-viral-notes](./qiling-xiaohongshu-weekly-viral-notes/) |
+| 小红书黑马爆文榜｜低粉爆文｜账号增长 · 器灵AI | 发现低粉账号的高表现笔记，研究冷启动和内容增长样本。 | [qiling-xiaohongshu-dark-horse-notes](./qiling-xiaohongshu-dark-horse-notes/) |
+| 小红书每日爆款榜｜小红书日榜｜笔记选题 · 器灵AI | 按日期和分类查询每日爆款笔记，让选题会直接基于真实榜单。 | [qiling-xiaohongshu-daily-viral-notes](./qiling-xiaohongshu-daily-viral-notes/) |
+| 抖音每日点赞飙升榜｜抖音日榜｜短视频选题 · 器灵AI | 查询每日点赞增速突出的作品，更早发现正在起量的短视频。 | [qiling-douyin-daily-like-surge](./qiling-douyin-daily-like-surge/) |
+| 抖音七日点赞飙升榜｜抖音周榜｜短视频复盘 · 器灵AI | 查看七日点赞飙升作品，完成短视频周度复盘和趋势研究。 | [qiling-douyin-weekly-like-surge](./qiling-douyin-weekly-like-surge/) |
+| 抖音每日热门作品榜｜抖音热门视频｜分类榜单 · 器灵AI | 按分类和日期查询热门作品，建立可追踪的短视频选题样本库。 | [qiling-douyin-daily-popular-videos](./qiling-douyin-daily-popular-videos/) |
 
 ### 文案提取
 
-| Skill | 独立目录 |
-|---|---|
-| B站视频文案提取｜B站视频转文字｜时间戳字幕 · 器灵AI | [qiling-bilibili-video-transcript](./qiling-bilibili-video-transcript/) |
-| 抖音视频文案提取｜抖音视频转文字｜口播拆解 · 器灵AI | [qiling-douyin-video-transcript](./qiling-douyin-video-transcript/) |
-| 快手视频文案提取｜快手视频转文字｜口播整理 · 器灵AI | [qiling-kuaishou-video-transcript](./qiling-kuaishou-video-transcript/) |
-| 视频号文案提取｜视频号视频转文字｜口播拆解 · 器灵AI | [qiling-wechat-channels-transcript](./qiling-wechat-channels-transcript/) |
-| 小红书视频文案提取｜小红书视频转文字｜口播笔记 · 器灵AI | [qiling-xiaohongshu-video-transcript](./qiling-xiaohongshu-video-transcript/) |
+| Skill | 介绍 | 独立目录 |
+|---|---|---|
+| B站视频文案提取｜B站视频转文字｜时间戳字幕 · 器灵AI | 从B站视频异步提取完整文案和带时间戳的分句，方便复盘与引用。 | [qiling-bilibili-video-transcript](./qiling-bilibili-video-transcript/) |
+| 抖音视频文案提取｜抖音视频转文字｜口播拆解 · 器灵AI | 输入抖音链接或分享文本，获取口播文案与时间戳分句。 | [qiling-douyin-video-transcript](./qiling-douyin-video-transcript/) |
+| 快手视频文案提取｜快手视频转文字｜口播整理 · 器灵AI | 把快手视频快速转成可检索、可复用的完整文字稿。 | [qiling-kuaishou-video-transcript](./qiling-kuaishou-video-transcript/) |
+| 视频号文案提取｜视频号视频转文字｜口播拆解 · 器灵AI | 从视频号作品提取口播文案与分句，适合内容拆解和复盘。 | [qiling-wechat-channels-transcript](./qiling-wechat-channels-transcript/) |
+| 小红书视频文案提取｜小红书视频转文字｜口播笔记 · 器灵AI | 把小红书视频内容整理成完整文案，方便研究、检索和二次创作。 | [qiling-xiaohongshu-video-transcript](./qiling-xiaohongshu-video-transcript/) |
 
 [机器可读目录](./qiling-api-skills.json) · [生成式搜索摘要](./llms.txt) · [器灵 API 文档](https://toolsoul.daniu7.cn/apis)
 
@@ -209,7 +210,7 @@ skills/
     └── assets/
 ```
 
-如果目标应用只支持 ZIP 导入，请分别把两个 Skill 文件夹压缩后导入。
+如果目标应用只支持 ZIP 导入，请分别压缩所需的 Skill 文件夹。21 个器灵 API Skills 同样位于仓库根目录，每个 `qiling-*` 目录都是一个独立安装包。
 
 ---
 
@@ -285,9 +286,9 @@ gzh-paiban-skill/
 
 ## English
 
-ToolSoul Qiling AI Writing Skills is an open repository for AI-agent-powered WeChat Official Account workflows. It includes two reusable skills for Chinese article writing, human-style editing, illustration prompts, Markdown/Word/PDF-to-WeChat HTML layout, custom theme generation, and paste-ready WeChat formatting.
+ToolSoul Qiling AI Skills is an open repository for AI-agent-powered content workflows. It includes WeChat article writing and layout skills plus 21 independent Qiling API skills for Chinese AI-text humanizing, hot rankings, viral content research, short-video download, and video transcript extraction.
 
-Search terms: WeChat article workflow, WeChat Official Account layout, AI writing skill, Codex skill, Markdown to WeChat HTML, Chinese content workflow.
+Search terms: WeChat article workflow, WeChat Official Account layout, Chinese AI humanizer, Zhihu hot search, Weibo hot search, Xiaohongshu viral notes, Douyin trend ranking, short-video downloader, video transcript, Codex skill, Qiling API, ToolSoul.
 
 ---
 
@@ -300,4 +301,4 @@ Search terms: WeChat article workflow, WeChat Official Account layout, AI writin
 
 ---
 
-关键词：公众号写作、公众号排版、微信排版、公众号 HTML、Markdown 转公众号、Word 转公众号、PDF 转公众号、公众号封面、公众号配图、去 AI 味、AI 写作、Codex Skill、ToolSoul、器灵AI。
+关键词：公众号写作、公众号排版、微信排版、公众号 HTML、Markdown 转公众号、Word 转公众号、PDF 转公众号、公众号封面、公众号配图、去 AI 味、AI 写作、知乎热搜、微博热搜、小红书爆款笔记、公众号爆款榜、抖音点赞飙升榜、短视频下载、B站视频转文字、抖音文案提取、快手文案提取、视频号文案提取、小红书文案提取、API Skill、Codex Skill、ToolSoul、器灵AI。
