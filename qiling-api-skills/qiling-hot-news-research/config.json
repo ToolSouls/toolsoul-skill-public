@@ -1,0 +1,28 @@
+{
+  "operation": "hot_news",
+  "title": "热点信息扩充｜选题调研｜新闻来源汇总",
+  "category": "创作效率",
+  "endpoint": "/api/v1/open/hot-news",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "topic",
+      "type": "string",
+      "required": true,
+      "description": "需要扩充的热点主题，1–64 字符。"
+    },
+    {
+      "name": "keywords",
+      "type": "array",
+      "required": false,
+      "description": "关注关键词，最多 8 个，每个 1–20 字符。"
+    },
+    {
+      "name": "count",
+      "type": "integer",
+      "required": false,
+      "description": "返回来源条数，1–20，默认 5。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=hot_news"
+}

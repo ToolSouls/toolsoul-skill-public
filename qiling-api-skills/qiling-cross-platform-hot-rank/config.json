@@ -1,0 +1,28 @@
+{
+  "operation": "platform_hot_rank",
+  "title": "跨平台热点榜｜全网热搜查询｜多平台选题",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/platform_hot_rank",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "platform",
+      "type": "integer",
+      "required": true,
+      "description": "平台编号：1快手、2抖音、6小红书、5微博、7百度、8B站、9知乎、10今日头条。"
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": true,
+      "description": "起始日期，格式 yyyy-MM-dd。"
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": true,
+      "description": "截止日期，格式 yyyy-MM-dd。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=platform_hot_rank"
+}

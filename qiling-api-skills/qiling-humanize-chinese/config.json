@@ -1,0 +1,16 @@
+{
+  "operation": "remove_ai",
+  "title": "中文文章去AI味｜降AI痕迹｜公众号文案改写",
+  "category": "创作效率",
+  "endpoint": "/api/v1/open/remove-ai",
+  "mode": "task",
+  "params": [
+    {
+      "name": "text",
+      "type": "string",
+      "required": true,
+      "description": "需要改写的正文，1–2000 字符；长文由脚本分段。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=remove_ai"
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "公众号10W+文章｜十万加爆文库｜选题对标 · 器灵AI"
+  short_description: "公众号10W+文章｜十万加爆文库｜选题对标，一个 Skill 直接接入 Agent。按内容分类和日期获取公众号 10W+ 阅读…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-wechat-10w-plus-articles 帮我完成公众号10W+文章，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

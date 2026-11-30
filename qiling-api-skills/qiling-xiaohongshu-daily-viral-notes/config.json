@@ -1,0 +1,22 @@
+{
+  "operation": "xhs_daily_viral_notes",
+  "title": "小红书每日爆款榜｜小红书日榜｜笔记选题",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/xhs_daily_viral_notes",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "rankDate",
+      "type": "string",
+      "required": true,
+      "description": "榜单日期，格式 yyyy-MM-dd，只能查询近 30 天。"
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "required": true,
+      "description": "内容分类，例如综合全部。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=xhs_daily_viral_notes"
+}

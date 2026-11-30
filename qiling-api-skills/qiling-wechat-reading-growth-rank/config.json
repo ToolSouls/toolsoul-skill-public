@@ -1,0 +1,16 @@
+{
+  "operation": "wechat_reading_growth_rank",
+  "title": "公众号阅读增长榜｜公众号爆文查询｜选题分析",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/wechat_reading_growth_rank",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "rankDate",
+      "type": "string",
+      "required": true,
+      "description": "榜单日期，格式 yyyy-MM-dd。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank"
+}

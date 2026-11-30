@@ -1,0 +1,8 @@
+interface:
+  display_name: "热点信息扩充｜选题调研｜新闻来源汇总 · 器灵AI"
+  short_description: "热点信息扩充｜选题调研｜新闻来源汇总，一个 Skill 直接接入 Agent。按主题汇总近期公开信息，获得去重、排序后的热点概…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-hot-news-research 帮我完成热点信息扩充，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

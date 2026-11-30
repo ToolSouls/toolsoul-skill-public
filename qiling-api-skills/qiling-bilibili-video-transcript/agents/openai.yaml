@@ -1,0 +1,8 @@
+interface:
+  display_name: "B站视频文案提取｜B站视频转文字｜时间戳字幕 · 器灵AI"
+  short_description: "B站视频文案提取｜B站视频转文字｜时间戳字幕，一个 Skill 直接接入 Agent。提交 B 站视频链接，异步提取完整文案和…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-bilibili-video-transcript 帮我完成B站视频文案提取，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

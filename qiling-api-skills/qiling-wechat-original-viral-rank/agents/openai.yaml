@@ -1,0 +1,8 @@
+interface:
+  display_name: "公众号原创爆款榜｜原创文章榜单｜爆款选题 · 器灵AI"
+  short_description: "公众号原创爆款榜｜原创文章榜单｜爆款选题，一个 Skill 直接接入 Agent。按内容分类和日期查询公众号原创爆款文章榜单。"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-wechat-original-viral-rank 帮我完成公众号原创爆款榜，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

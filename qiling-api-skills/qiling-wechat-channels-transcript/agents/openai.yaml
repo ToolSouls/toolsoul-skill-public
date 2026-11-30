@@ -1,0 +1,8 @@
+interface:
+  display_name: "视频号文案提取｜视频号视频转文字｜口播拆解 · 器灵AI"
+  short_description: "视频号文案提取｜视频号视频转文字｜口播拆解，一个 Skill 直接接入 Agent。提交视频号作品链接，异步提取完整文案和带时…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-wechat-channels-transcript 帮我完成视频号文案提取，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

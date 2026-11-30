@@ -1,0 +1,28 @@
+{
+  "operation": "douyin_daily_popular_videos",
+  "title": "抖音每日热门作品榜｜抖音热门视频｜分类榜单",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/douyin_daily_popular_videos",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "type",
+      "type": "string",
+      "required": true,
+      "description": "内容分类，例如二次元、美食、科技数码。"
+    },
+    {
+      "name": "startTime",
+      "type": "string",
+      "required": true,
+      "description": "开始日期，格式 yyyy-MM-dd。"
+    },
+    {
+      "name": "endTime",
+      "type": "string",
+      "required": true,
+      "description": "结束日期，格式 yyyy-MM-dd。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos"
+}

@@ -1,0 +1,28 @@
+{
+  "operation": "wechat_10w_articles",
+  "title": "公众号10W+文章｜十万加爆文库｜选题对标",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/wechat_10w_articles",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "type",
+      "type": "string",
+      "required": true,
+      "description": "内容分类，例如知识百科、科技数码、总排名。"
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": true,
+      "description": "开始日期，格式 yyyy-MM-dd。"
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": true,
+      "description": "结束日期，格式 yyyy-MM-dd，查询跨度不超过 60 天。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles"
+}

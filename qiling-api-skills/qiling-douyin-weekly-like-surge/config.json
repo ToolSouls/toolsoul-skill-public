@@ -1,0 +1,22 @@
+{
+  "operation": "douyin_weekly_like_surge",
+  "title": "抖音七日点赞飙升榜｜抖音周榜｜短视频复盘",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/douyin_weekly_like_surge",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "type",
+      "type": "string",
+      "required": false,
+      "description": "内容分类；为空或“全部”时查询全部分类。"
+    },
+    {
+      "name": "startTime",
+      "type": "string",
+      "required": false,
+      "description": "榜单日期，格式 yyyy-MM-dd；不传默认前日。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=douyin_weekly_like_surge"
+}

@@ -1,0 +1,28 @@
+{
+  "operation": "wechat_original_hits_rank",
+  "title": "公众号原创爆款榜｜原创文章榜单｜爆款选题",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/wechat_original_hits_rank",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "type",
+      "type": "string",
+      "required": true,
+      "description": "内容分类，例如知识百科、科技数码、总排名。"
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": true,
+      "description": "开始日期，格式 yyyy-MM-dd。"
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": true,
+      "description": "结束日期，格式 yyyy-MM-dd。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank"
+}

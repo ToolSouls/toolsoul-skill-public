@@ -1,0 +1,40 @@
+{
+  "operation": "xhs_viral_notes_insight",
+  "title": "小红书爆款笔记洞察｜小红书选题｜笔记互动分析",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/xhs_viral_notes_insight",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "required": false,
+      "description": "搜索关键词；不传则按互动数返回热门数据。"
+    },
+    {
+      "name": "pageNum",
+      "type": "integer",
+      "required": false,
+      "description": "页码，默认 1。"
+    },
+    {
+      "name": "pageSize",
+      "type": "integer",
+      "required": false,
+      "description": "每页条数，默认 10，最大 50。"
+    },
+    {
+      "name": "startDate",
+      "type": "string",
+      "required": false,
+      "description": "开始日期，格式 yyyy-MM-dd。"
+    },
+    {
+      "name": "endDate",
+      "type": "string",
+      "required": false,
+      "description": "结束日期，格式 yyyy-MM-dd。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=xhs_viral_notes_insight"
+}

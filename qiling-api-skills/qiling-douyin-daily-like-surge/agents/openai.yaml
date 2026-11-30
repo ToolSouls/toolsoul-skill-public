@@ -1,0 +1,8 @@
+interface:
+  display_name: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题 · 器灵AI"
+  short_description: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题，一个 Skill 直接接入 Agent。查询抖音每日点赞飙升作品榜，可按内容分类和日…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-douyin-daily-like-surge 帮我完成抖音每日点赞飙升榜，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

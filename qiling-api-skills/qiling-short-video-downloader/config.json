@@ -1,0 +1,16 @@
+{
+  "operation": "short_video_downloader",
+  "title": "短视频下载器｜抖音视频解析｜小红书图文下载",
+  "category": "视频下载",
+  "endpoint": "/api/v1/open/call/short_video_downloader",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "url",
+      "type": "string",
+      "required": true,
+      "description": "短视频或图文作品的公开分享链接。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=short_video_downloader"
+}

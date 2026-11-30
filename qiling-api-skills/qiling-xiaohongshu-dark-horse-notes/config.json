@@ -1,0 +1,22 @@
+{
+  "operation": "xhs_dark_horse_notes",
+  "title": "小红书黑马爆文榜｜低粉爆文｜账号增长",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/xhs_dark_horse_notes",
+  "mode": "sync",
+  "params": [
+    {
+      "name": "category",
+      "type": "string",
+      "required": true,
+      "description": "内容分类，例如综合全部、潮流鞋包。"
+    },
+    {
+      "name": "rankDate",
+      "type": "string",
+      "required": true,
+      "description": "榜单日期，格式 yyyy-MM-dd，最多查询最近 30 天。"
+    }
+  ],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=xhs_dark_horse_notes"
+}

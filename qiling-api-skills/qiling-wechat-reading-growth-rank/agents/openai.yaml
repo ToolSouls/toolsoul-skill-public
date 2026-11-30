@@ -1,0 +1,8 @@
+interface:
+  display_name: "公众号阅读增长榜｜公众号爆文查询｜选题分析 · 器灵AI"
+  short_description: "公众号阅读增长榜｜公众号爆文查询｜选题分析，一个 Skill 直接接入 Agent。按日期获取公众号阅读增长榜单，发现近期阅读…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-wechat-reading-growth-rank 帮我完成公众号阅读增长榜，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

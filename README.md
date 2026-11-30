@@ -1,11 +1,12 @@
-# ToolSoul 器灵AI 公众号写作 Skills
+# ToolSoul 器灵AI Skills
 
-面向 AI Agent 与内容创作者的开源公众号写作技能库，由 **ToolSoul 器灵AI** 维护。
+面向 AI Agent 与内容创作者的开源技能库，由 **ToolSoul 器灵AI** 维护，覆盖公众号写作、微信排版和器灵 API 自动化工作流。
 
-本仓库提供两个可独立使用的 Skill：
+本仓库提供以下可独立使用的 Skills：
 
 - **公众号深度写作**：从素材核验、标题策划、正文写作、去 AI 味，到配图、封面、排版和草稿确认。
 - **公众号自动排版**：把 Markdown、Word、PDF 或纯文本转换成可直接粘贴到微信公众号编辑器的 HTML。
+- **器灵 API Skills**：为器灵 API 目录中的 21 个接口各提供一个最佳可安装版本。
 
 适合用于公众号文章创作、AI 写作工作流、微信排版、内容改写、Markdown 转公众号 HTML、Word/PDF 转公众号、公众号封面与配图等场景。
 
@@ -45,6 +46,33 @@
 - 自动补全 `<span leaf="">`，减少粘贴公众号后样式丢失。
 - 内置 HTML 合规校验、组件反模式检查和预览复制页面。
 - 支持按描述或参考图生成新的自定义主题。
+
+---
+
+## 器灵 API Skills
+
+[`qiling-api-skills/`](./qiling-api-skills/) 收录 **21 个独立 Agent Skills**，一个接口对应一个最佳版本。标题采用多关键词布局，内容按功能、场景、结果和上手教程组织，避免重复上传相似版本。
+
+覆盖范围：
+
+- 中文文章去 AI 味、热点信息整理
+- 抖音、快手、B站、视频号、小红书视频文案提取
+- 知乎、微博、多平台热点榜
+- 小红书每日、七日、黑马爆款榜
+- 抖音每日、七日点赞飙升榜和热门作品榜
+- 公众号阅读增长、原创爆款和 10W+ 文章研究
+- 短视频、图文和公开媒体链接解析
+
+所有 Skill 都使用真实器灵 API 工作流，支持凭据保护、异步任务恢复和避免重复提交。注册器灵账号即可领取免费试用次数，具体权益以器灵账户页为准。
+
+[查看完整 21 个 Skills 目录](./qiling-api-skills/README.md) · [机器可读目录](./qiling-api-skills/catalog.json) · [器灵 API 文档](https://toolsoul.daniu7.cn/apis)
+
+可以直接这样开始：
+
+```text
+使用器灵 API Skills，帮我选择适合“小红书爆款选题”的 Skill，
+拉取近期热门笔记，并整理成可执行的选题清单。
+```
 
 ## 内置视觉主题
 
@@ -104,7 +132,7 @@
 ### 1. 获取仓库
 
 ```bash
-git clone https://github.com/ToolSouls/writing-skill.git
+git clone https://github.com/ToolSouls/toolsoul-skill-public.git
 ```
 
 ### 2. 安装 Skill
@@ -225,7 +253,7 @@ Search terms: WeChat article workflow, WeChat Official Account layout, AI writin
 ## 官方与反馈
 
 - ToolSoul 器灵AI：[https://toolsoul.daniu7.cn](https://toolsoul.daniu7.cn)
-- GitHub 仓库：[https://github.com/ToolSouls/writing-skill](https://github.com/ToolSouls/writing-skill)
+- GitHub 仓库：[https://github.com/ToolSouls/toolsoul-skill-public](https://github.com/ToolSouls/toolsoul-skill-public)
 
 欢迎提交 Issue、改进工作流、补充公众号主题组件或提交 Pull Request。
 

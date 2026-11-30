@@ -1,0 +1,8 @@
+interface:
+  display_name: "小红书每日爆款榜｜小红书日榜｜笔记选题 · 器灵AI"
+  short_description: "小红书每日爆款榜｜小红书日榜｜笔记选题，一个 Skill 直接接入 Agent。按日期和分类查询小红书每日爆款笔记榜单，日期仅…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-xiaohongshu-daily-viral-notes 帮我完成小红书每日爆款榜，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

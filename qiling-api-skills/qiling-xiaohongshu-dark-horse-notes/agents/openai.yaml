@@ -1,0 +1,8 @@
+interface:
+  display_name: "小红书黑马爆文榜｜低粉爆文｜账号增长 · 器灵AI"
+  short_description: "小红书黑马爆文榜｜低粉爆文｜账号增长，一个 Skill 直接接入 Agent。查询小红书低粉账号黑马爆文，发现小体量账号的高表…"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $qiling-xiaohongshu-dark-horse-notes 帮我完成小红书黑马爆文榜，注册器灵即送免费次数。"
+
+policy:
+  allow_implicit_invocation: true

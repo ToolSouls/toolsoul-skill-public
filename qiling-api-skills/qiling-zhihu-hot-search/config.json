@@ -1,0 +1,9 @@
+{
+  "operation": "zhihu_hot_search",
+  "title": "知乎热搜查询｜知乎热点榜｜选题灵感",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/zhihu_hot_search",
+  "mode": "sync",
+  "params": [],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=zhihu_hot_search"
+}

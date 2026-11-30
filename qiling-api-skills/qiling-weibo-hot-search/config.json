@@ -1,0 +1,9 @@
+{
+  "operation": "weibo_hot_search",
+  "title": "微博热搜查询｜微博实时热榜｜社媒选题",
+  "category": "爆款内容",
+  "endpoint": "/api/v1/open/call/weibo_hot_search",
+  "mode": "sync",
+  "params": [],
+  "official_url": "https://toolsoul.daniu7.cn/apis?api=weibo_hot_search"
+}
