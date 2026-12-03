@@ -2,14 +2,14 @@
   "operation": "video_copy_kuaishou",
   "title": "快手视频文案提取｜快手视频转文字｜口播整理",
   "category": "文案提取",
-  "endpoint": "/api/v1/open/tasks",
+  "endpoint": "/api/v1/open/call/video_copy_kuaishou",
   "mode": "task",
   "params": [
     {
       "name": "url",
       "type": "string",
       "required": true,
-      "description": "快手视频链接。"
+      "description": "快手视频链接；一次只接收一个链接。"
     }
   ],
   "official_url": "https://toolsoul.daniu7.cn/apis?api=video_copy_kuaishou"

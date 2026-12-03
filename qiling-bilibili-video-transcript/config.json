@@ -2,14 +2,14 @@
   "operation": "video_copy_bilibili",
   "title": "B站视频文案提取｜B站视频转文字｜时间戳字幕",
   "category": "文案提取",
-  "endpoint": "/api/v1/open/tasks",
+  "endpoint": "/api/v1/open/call/video_copy_bilibili",
   "mode": "task",
   "params": [
     {
       "name": "url",
       "type": "string",
       "required": true,
-      "description": "B 站视频作品地址。"
+      "description": "B 站视频作品地址；一次只接收一个链接。"
     }
   ],
   "official_url": "https://toolsoul.daniu7.cn/apis?api=video_copy_bilibili"

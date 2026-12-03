@@ -2,7 +2,7 @@
   "operation": "remove_ai",
   "title": "中文文章去AI味｜降AI痕迹｜公众号文案改写",
   "category": "创作效率",
-  "endpoint": "/api/v1/open/remove-ai",
+  "endpoint": "/api/v1/open/call/remove_ai",
   "mode": "task",
   "params": [
     {

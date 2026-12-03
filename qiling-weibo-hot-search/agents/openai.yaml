@@ -2,7 +2,7 @@ interface:
   display_name: "微博热搜查询｜微博实时热榜｜社媒选题 · 器灵AI"
   short_description: "微博热搜查询｜微博实时热榜｜社媒选题，一个 Skill 直接接入 Agent。获取微博实时热搜榜，快速了解当前公共讨论焦点。"
   brand_color: "#2563EB"
-  default_prompt: "使用 $qiling-weibo-hot-search 帮我完成微博热搜查询，注册器灵即送免费次数。"
+  default_prompt: "使用 $qiling-weibo-hot-search 查询「微博热搜查询」，按我给出的日期和分类调用真实接口，并返回原始结果。"
 
 policy:
   allow_implicit_invocation: true

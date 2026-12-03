@@ -1,6 +1,6 @@
 # 知乎热搜查询｜知乎热点榜｜选题灵感接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=zhihu_hot_search)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=zhihu_hot_search)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

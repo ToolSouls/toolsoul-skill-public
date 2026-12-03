@@ -1,6 +1,6 @@
 # 抖音每日热门作品榜｜抖音热门视频｜分类榜单接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

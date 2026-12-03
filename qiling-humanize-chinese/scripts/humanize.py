@@ -360,7 +360,7 @@ def rewrite_locked(text, output, state_path, key, wait_seconds):
             part["status"] = "submitting"
             write_json(state_path, state)
             try:
-                receipt = request("POST", "/api/v1/open/remove-ai", key, {"text": chunk})
+                receipt = request("POST", "/api/v1/open/call/remove_ai", key, {"text": chunk})
             except RemoteError as error:
                 if error.status in (401, 402, 403, 404, 422, 429):
                     part["status"] = "ready"

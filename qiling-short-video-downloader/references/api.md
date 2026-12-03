@@ -1,6 +1,6 @@
 # 短视频下载器｜抖音视频解析｜小红书图文下载接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=short_video_downloader)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=short_video_downloader)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

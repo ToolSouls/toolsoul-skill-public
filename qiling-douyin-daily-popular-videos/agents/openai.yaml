@@ -2,7 +2,7 @@ interface:
   display_name: "抖音每日热门作品榜｜抖音热门视频｜分类榜单 · 器灵AI"
   short_description: "抖音每日热门作品榜｜抖音热门视频｜分类榜单，一个 Skill 直接接入 Agent。按内容分类和日期范围查询抖音每日热门作品榜。"
   brand_color: "#2563EB"
-  default_prompt: "使用 $qiling-douyin-daily-popular-videos 帮我完成抖音每日热门作品榜，注册器灵即送免费次数。"
+  default_prompt: "使用 $qiling-douyin-daily-popular-videos 查询「抖音每日热门作品榜」，按我给出的日期和分类调用真实接口，并返回原始结果。"
 
 policy:
   allow_implicit_invocation: true

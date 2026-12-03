@@ -318,6 +318,37 @@ def read_payload(path):
     return payload
 
 
+def validate_payload(config, payload):
+    params = config.get("params", [])
+    if not isinstance(params, list):
+        raise ClientError("Skill 配置的参数字段无效。")
+    for param in params:
+        if not isinstance(param, dict) or not isinstance(param.get("name"), str):
+            raise ClientError("Skill 配置的参数字段无效。")
+        name = param["name"]
+        if param.get("required") and name not in payload:
+            raise ClientError(f"缺少必填参数：{name}。")
+        if name not in payload:
+            continue
+        value = payload[name]
+        expected = param.get("type")
+        type_ok = {
+            "string": lambda item: isinstance(item, str),
+            "number": lambda item: isinstance(item, (int, float)) and not isinstance(item, bool),
+            "integer": lambda item: isinstance(item, int) and not isinstance(item, bool),
+            "boolean": lambda item: isinstance(item, bool),
+            "array": lambda item: isinstance(item, list),
+            "object": lambda item: isinstance(item, dict),
+        }.get(expected, lambda item: True)(value)
+        if not type_ok:
+            raise ClientError(f"参数 {name} 的类型应为 {expected}。")
+        if name == "url":
+            links = re.findall(r"https?://[^\s]+", value)
+            if len(links) > 1:
+                raise ClientError("一次任务只接收一个视频链接；多条视频请逐条执行。")
+    return payload
+
+
 def wait_for_task(task_id, key, deadline):
     while time.monotonic() < deadline:
         try:
@@ -550,6 +581,7 @@ def main():
         else:
             config = load_config()
             payload = read_payload(args.input)
+            validate_payload(config, payload)
             active_key, _ = load_key()
             verify_key(active_key)
             if args.command == "call":

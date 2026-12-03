@@ -2,14 +2,14 @@
   "operation": "video_copy_shipinhao",
   "title": "视频号文案提取｜视频号视频转文字｜口播拆解",
   "category": "文案提取",
-  "endpoint": "/api/v1/open/tasks",
+  "endpoint": "/api/v1/open/call/video_copy_shipinhao",
   "mode": "task",
   "params": [
     {
       "name": "url",
       "type": "string",
       "required": true,
-      "description": "视频号作品链接。"
+      "description": "视频号作品链接；一次只接收一个链接。"
     }
   ],
   "official_url": "https://toolsoul.daniu7.cn/apis?api=video_copy_shipinhao"

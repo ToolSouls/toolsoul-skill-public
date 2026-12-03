@@ -1,6 +1,6 @@
 # 抖音七日点赞飙升榜｜抖音周榜｜短视频复盘接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_weekly_like_surge)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_weekly_like_surge)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

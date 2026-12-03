@@ -1,13 +1,13 @@
 # 热点信息扩充｜选题调研｜新闻来源汇总接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=hot_news)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=hot_news)，在线目录核对日期：2026-12-03。
 
 ## 请求
 
 | 项目 | 值 |
 |---|---|
 | 方法 | POST |
-| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/hot-news` |
+| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/call/hot_news` |
 | 鉴权 | 请求头 `x-api-key: <用户 API Key>` |
 | 内容类型 | `application/json` |
 | 调用方式 | 同步返回 |

@@ -1,6 +1,6 @@
 # 公众号阅读增长榜｜公众号爆文查询｜选题分析接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

@@ -1,6 +1,6 @@
 # 小红书黑马爆文榜｜低粉爆文｜账号增长接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=xhs_dark_horse_notes)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=xhs_dark_horse_notes)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

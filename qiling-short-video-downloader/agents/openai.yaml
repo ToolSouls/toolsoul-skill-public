@@ -2,7 +2,7 @@ interface:
   display_name: "短视频下载器｜抖音视频解析｜小红书图文下载 · 器灵AI"
   short_description: "短视频下载器｜抖音视频解析｜小红书图文下载，一个 Skill 直接接入 Agent。解析抖音、快手、B站、视频号、小红书等平台…"
   brand_color: "#2563EB"
-  default_prompt: "使用 $qiling-short-video-downloader 帮我完成短视频下载器，注册器灵即送免费次数。"
+  default_prompt: "使用 $qiling-short-video-downloader 查询「短视频下载器」，按我给出的日期和分类调用真实接口，并返回原始结果。"
 
 policy:
   allow_implicit_invocation: true

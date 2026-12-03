@@ -1,13 +1,13 @@
 # 小红书视频文案提取｜小红书视频转文字｜口播笔记接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=video_copy_xiaohongshu)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=video_copy_xiaohongshu)，在线目录核对日期：2026-12-03。
 
 ## 请求
 
 | 项目 | 值 |
 |---|---|
 | 方法 | POST |
-| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/tasks` |
+| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/call/video_copy_xiaohongshu` |
 | 鉴权 | 请求头 `x-api-key: <用户 API Key>` |
 | 内容类型 | `application/json` |
 | 调用方式 | 异步任务 |
@@ -22,7 +22,7 @@
 
 | 参数 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `url` | string | 是 | 小红书视频作品链接。 |
+| `url` | string | 是 | 小红书视频作品链接；一次只接收一个链接。 |
 
 示例请求体：
 

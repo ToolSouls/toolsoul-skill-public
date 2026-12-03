@@ -1,6 +1,6 @@
 # 跨平台热点榜｜全网热搜查询｜多平台选题接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=platform_hot_rank)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=platform_hot_rank)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

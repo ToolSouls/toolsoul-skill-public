@@ -2,7 +2,7 @@
   "operation": "hot_news",
   "title": "热点信息扩充｜选题调研｜新闻来源汇总",
   "category": "创作效率",
-  "endpoint": "/api/v1/open/hot-news",
+  "endpoint": "/api/v1/open/call/hot_news",
   "mode": "sync",
   "params": [
     {

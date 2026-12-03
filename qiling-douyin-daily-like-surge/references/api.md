@@ -1,6 +1,6 @@
 # 抖音每日点赞飙升榜｜抖音日榜｜短视频选题接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_like_surge)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_like_surge)，在线目录核对日期：2026-12-03。
 
 ## 请求
 

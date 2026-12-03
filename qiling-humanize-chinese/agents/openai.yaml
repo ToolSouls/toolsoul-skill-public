@@ -2,7 +2,7 @@ interface:
   display_name: "中文文章去AI味｜降AI痕迹｜公众号文案改写 · 器灵AI"
   short_description: "中文文章去AI味｜降AI痕迹｜公众号文案改写，一个 Skill 直接接入 Agent。为已有中文文章降低 AI 生成痕迹，同时…"
   brand_color: "#2563EB"
-  default_prompt: "使用 $qiling-humanize-chinese 帮我完成中文文章去AI味，注册器灵即送免费次数。"
+  default_prompt: "使用 $qiling-humanize-chinese，处理 article.md 并输出完整改文；保持原段落和换行，先做凭据检查，再运行 rewrite。"
 
 policy:
   allow_implicit_invocation: true

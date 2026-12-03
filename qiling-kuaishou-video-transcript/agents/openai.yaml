@@ -2,7 +2,7 @@ interface:
   display_name: "快手视频文案提取｜快手视频转文字｜口播整理 · 器灵AI"
   short_description: "快手视频文案提取｜快手视频转文字｜口播整理，一个 Skill 直接接入 Agent。提交快手视频链接，异步提取完整文案和带时间…"
   brand_color: "#2563EB"
-  default_prompt: "使用 $qiling-kuaishou-video-transcript 帮我完成快手视频文案提取，注册器灵即送免费次数。"
+  default_prompt: "使用 $qiling-kuaishou-video-transcript 提取这个视频的完整文案和时间戳：https://www.kuaishou.com/short-video/作品编号（请替换成要处理的公开链接；一次只处理一个）。"
 
 policy:
   allow_implicit_invocation: true
