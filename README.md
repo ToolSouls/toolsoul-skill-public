@@ -1,6 +1,6 @@
-# 器灵AI开放平台开源 Skills
+# 器灵AI 开源 Skills
 
-> 由 [器灵AI开放平台](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)（ToolSouls）维护。
+> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)（ToolSouls）维护。
 
 面向 AI Agent 与内容创作者的开源技能库。这里既有公众号深度写作与微信排版能力，也提供中文文章去 AI 味、热点榜单查询、短视频素材解析和多平台视频文案提取等器灵 API 工作流。
 
@@ -12,7 +12,7 @@
 
 适合用于公众号文章创作、AI 写作工作流、微信排版、文章去 AI 味、知乎和微博热搜、跨平台爆款榜、公众号与小红书内容研究、抖音热门视频分析、短视频下载、B站/抖音/快手/视频号/小红书文案提取、Markdown 转公众号 HTML、Word/PDF 转公众号、封面与配图等场景。
 
-官网：[器灵AI开放平台官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public) · [API Skills 文档](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
+官网：[器灵AI官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public) · [API Skills 文档](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
 
 ---
 
@@ -20,9 +20,9 @@
 
 | Skill | 目录 | 主要能力 | 调用名 |
 | --- | --- | --- | --- |
-| 器灵AI开放平台公众号深度写作 | [`wechat-article-workflow`](./wechat-article-workflow/) | 选题、素材整理、标题、写作、去 AI 味、配图、封面、预览、草稿确认 | `$wechat-article-workflow` |
-| 器灵AI开放平台公众号排版 | [`gzh-paiban-skill`](./gzh-paiban-skill/) | Markdown/Word/PDF/纯文本转公众号 HTML、自动排版、主题组件、自定义主题 | `$gzh-paiban-skill` |
-| 器灵AI开放平台 API Skills | [21 个独立目录](./qiling-api-skills.json) | 文章去 AI 味、热点榜单、爆款研究、短视频下载、视频文案提取 | `$qiling-*` |
+| 器灵AI公众号深度写作 | [`wechat-article-workflow`](./wechat-article-workflow/) | 选题、素材整理、标题、写作、去 AI 味、配图、封面、预览、草稿确认 | `$wechat-article-workflow` |
+| 器灵AI公众号排版 | [`gzh-paiban-skill`](./gzh-paiban-skill/) | Markdown/Word/PDF/纯文本转公众号 HTML、自动排版、主题组件、自定义主题 | `$gzh-paiban-skill` |
+| 器灵AI API Skills | [21 个独立目录](./qiling-api-skills.json) | 文章去 AI 味、热点榜单、爆款研究、短视频下载、视频文案提取 | `$qiling-*` |
 
 ---
 
@@ -296,7 +296,7 @@ Search terms: WeChat article workflow, WeChat Official Account layout, Chinese A
 
 ## 官方与反馈
 
-- 器灵AI开放平台官网：[https://toolsoul.daniu7.cn](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
+- 器灵AI官网：[https://toolsoul.daniu7.cn](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
 - GitHub 仓库：[https://github.com/ToolSouls/toolsoul-skill-public](https://github.com/ToolSouls/toolsoul-skill-public)
 
 欢迎提交 Issue、改进工作流、补充公众号主题组件或提交 Pull Request。
