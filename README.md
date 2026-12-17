@@ -1,6 +1,6 @@
 # 器灵AI 开源 Skills
 
-> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)（ToolSouls）维护。
+> 由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)（ToolSouls）维护。
 
 面向 AI Agent 与内容创作者的开源技能库。这里既有公众号深度写作与微信排版能力，也提供中文文章去 AI 味、热点榜单查询、短视频素材解析和多平台视频文案提取等器灵 API 工作流。
 
@@ -12,7 +12,7 @@
 
 适合用于公众号文章创作、AI 写作工作流、微信排版、文章去 AI 味、知乎和微博热搜、跨平台爆款榜、公众号与小红书内容研究、抖音热门视频分析、短视频下载、B站/抖音/快手/视频号/小红书文案提取、Markdown 转公众号 HTML、Word/PDF 转公众号、封面与配图等场景。
 
-官网：[器灵AI官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public) · [API Skills 文档](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
+官网：[器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public) · [API Skills 文档](https://daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
 
 ---
 
@@ -109,7 +109,7 @@
 | 视频号文案提取｜视频号视频转文字｜口播拆解 · 器灵AI | 从视频号作品提取口播文案与分句，适合内容拆解和复盘。 | [qiling-wechat-channels-transcript](./qiling-wechat-channels-transcript/) |
 | 小红书视频文案提取｜小红书视频转文字｜口播笔记 · 器灵AI | 把小红书视频内容整理成完整文案，方便研究、检索和二次创作。 | [qiling-xiaohongshu-video-transcript](./qiling-xiaohongshu-video-transcript/) |
 
-[机器可读目录](./qiling-api-skills.json) · [生成式搜索摘要](./llms.txt) · [器灵 API 文档](https://toolsoul.daniu7.cn/apis)
+[机器可读目录](./qiling-api-skills.json) · [生成式搜索摘要](./llms.txt) · [器灵 API 文档](https://daniu7.cn/apis)
 
 可以直接这样开始：
 
@@ -296,7 +296,7 @@ Search terms: WeChat article workflow, WeChat Official Account layout, Chinese A
 
 ## 官方与反馈
 
-- 器灵AI官网：[https://toolsoul.daniu7.cn](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
+- 器灵AI官网：[https://daniu7.cn](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=skills-public)
 - GitHub 仓库：[https://github.com/ToolSouls/toolsoul-skill-public](https://github.com/ToolSouls/toolsoul-skill-public)
 
 欢迎提交 Issue、改进工作流、补充公众号主题组件或提交 Pull Request。
