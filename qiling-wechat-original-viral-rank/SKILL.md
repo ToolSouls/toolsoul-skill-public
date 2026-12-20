@@ -6,7 +6,7 @@ displayName: "公众号原创爆款榜｜原创文章榜单｜爆款选题 · �
 description: "公众号原创爆款榜｜原创文章榜单｜爆款选题，一个 Skill 直接接入 Agent。按内容分类和日期查询公众号原创爆款文章榜单。 它把查看指定分类的公众号原创爆款、比较日期范围内的热门原创文章做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "公众号原创爆款榜｜原创文章榜单｜爆款选题，一个 Skill 直接接入 Agent。按内容分类和日期查询公众号原创爆款文章榜单。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "公众号原创爆款榜"
   - "原创文章榜单"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "公众号原创爆款榜｜原创文章榜单｜爆款选题 · 器灵AI"
   display_name_en: "ToolSoul WeChat Original Viral Ranking"
   description_zh: "公众号原创爆款榜｜原创文章榜单｜爆款选题，一个 Skill 直接接入 Agent。按内容分类和日期查询公众号原创爆款文章榜单。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "wechat_original_hits_rank"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank"
+  canonical_url: "https://daniu7.cn/apis?api=wechat_original_hits_rank"
   keywords:
     - "公众号原创爆款榜"
     - "原创文章榜单"
@@ -140,7 +140,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=wechat_original_hits_rank)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

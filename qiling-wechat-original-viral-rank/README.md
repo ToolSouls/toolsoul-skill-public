@@ -95,7 +95,7 @@
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=wechat_original_hits_rank)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

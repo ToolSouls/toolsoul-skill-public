@@ -6,7 +6,7 @@ displayName: "微博热搜查询｜微博实时热榜｜社媒选题 · 器灵AI
 description: "微博热搜查询｜微博实时热榜｜社媒选题，一个 Skill 直接接入 Agent。获取微博实时热搜榜，快速了解当前公共讨论焦点。 它把查看微博当前热搜、追踪公共讨论焦点做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "微博热搜查询｜微博实时热榜｜社媒选题，一个 Skill 直接接入 Agent。获取微博实时热搜榜，快速了解当前公共讨论焦点。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "微博热搜查询"
   - "微博实时热榜"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "微博热搜查询｜微博实时热榜｜社媒选题 · 器灵AI"
   display_name_en: "ToolSoul Weibo Hot Search"
   description_zh: "微博热搜查询｜微博实时热榜｜社媒选题，一个 Skill 直接接入 Agent。获取微博实时热搜榜，快速了解当前公共讨论焦点。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "weibo_hot_search"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=weibo_hot_search"
+  canonical_url: "https://daniu7.cn/apis?api=weibo_hot_search"
   keywords:
     - "微博热搜查询"
     - "微博实时热榜"
@@ -132,7 +132,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=weibo_hot_search)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=weibo_hot_search)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

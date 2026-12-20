@@ -6,17 +6,17 @@ display_name_en: ToolSoul Qiling AI WeChat Article Workflow
 description: |
   ToolSoul 器灵AI公众号文章完整工作流。适用于从素材整理、标题策划、正文写作、去AI味、配图与封面、微信兼容排版到草稿确认的公众号创作任务。强调事实保真、自然中文表达、公众号格式兼容和发布前校验。
 description_zh: >-
-  ToolSoul 器灵AI公众号深度写作：选题→素材核验→写作→去AI味→配图与封面→公众号排版→草稿确认。官网：https://toolsoul.daniu7.cn
+  ToolSoul 器灵AI公众号深度写作：选题→素材核验→写作→去AI味→配图与封面→公众号排版→草稿确认。官网：https://daniu7.cn
 description_en: >-
   ToolSoul Qiling AI workflow for WeChat Official Account articles, from research and drafting to illustration, layout, and draft review.
 version: 1.1.1
 author: ToolSoul 器灵AI
-homepage: https://toolsoul.daniu7.cn
+homepage: https://daniu7.cn
 ---
 
 # ToolSoul 器灵AI公众号深度写作
 
-ToolSoul 器灵AI官网：<https://toolsoul.daniu7.cn>
+ToolSoul 器灵AI官网：<https://daniu7.cn>
 
 ## 何时使用此 Skill
 

@@ -5,17 +5,17 @@ display_name: ToolSoul 器灵AI公众号排版
 display_name_zh: ToolSoul 器灵AI公众号排版
 display_name_en: ToolSoul Qiling AI GZH Design
 category: content-creation
-description_zh: "ToolSoul 器灵AI公众号排版引擎，将 Markdown、Word、PDF 或纯文本转换为可直接粘贴到公众号编辑器的 HTML。内置 8 套视觉主题，并支持文章类型布局配方、单篇稳定变化、微信兼容校验、自动排版和自定义主题生成。触发词：公众号排版、微信排版、自动排版、gzh。不用于普通网页、落地页或 PPT。官网：https://toolsoul.daniu7.cn"
+description_zh: "ToolSoul 器灵AI公众号排版引擎，将 Markdown、Word、PDF 或纯文本转换为可直接粘贴到公众号编辑器的 HTML。内置 8 套视觉主题，并支持文章类型布局配方、单篇稳定变化、微信兼容校验、自动排版和自定义主题生成。触发词：公众号排版、微信排版、自动排版、gzh。不用于普通网页、落地页或 PPT。官网：https://daniu7.cn"
 description_en: "ToolSoul Qiling AI WeChat Official Account layout engine with eight visual themes, article-type recipes, deterministic per-article variation, paste-ready HTML, and custom theme generation."
 description: "ToolSoul 器灵AI公众号排版：把 Markdown、Word、PDF 或纯文本排版为可直接粘贴到公众号编辑器的 HTML，内置 8 套主题、文章类型布局变化和微信兼容校验。触发词：公众号排版、微信排版、自动排版、gzh。不用于普通网页、落地页或 PPT。"
 author: ToolSoul 器灵AI
-homepage: https://toolsoul.daniu7.cn
+homepage: https://daniu7.cn
 agent_created: true
 ---
 
 # ToolSoul 器灵AI公众号排版 Skill
 
-ToolSoul 器灵AI官网：<https://toolsoul.daniu7.cn>
+ToolSoul 器灵AI官网：<https://daniu7.cn>
 
 把一篇 Markdown 文章转换为可直接复制粘贴进微信公众号编辑器、且粘贴后样式不丢失的 HTML。
 

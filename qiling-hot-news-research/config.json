@@ -24,5 +24,5 @@
       "description": "返回来源条数，1–20，默认 5。"
     }
   ],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=hot_news"
+  "official_url": "https://daniu7.cn/apis?api=hot_news"
 }

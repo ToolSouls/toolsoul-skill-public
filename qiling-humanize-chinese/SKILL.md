@@ -6,7 +6,7 @@ displayName: "中文文章去AI味｜降AI痕迹｜公众号文案改写 · 器�
 description: "中文文章去AI味｜降AI痕迹｜公众号文案改写，一个 Skill 直接接入 Agent。为已有中文文章降低 AI 生成痕迹，同时保留原文段落和换行。 它把降低中文文章的AI生成痕迹、保留段落和换行改写公众号文章做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "中文文章去AI味｜降AI痕迹｜公众号文案改写，一个 Skill 直接接入 Agent。为已有中文文章降低 AI 生成痕迹，同时保留原文段落和换行。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "中文文章去AI味"
   - "降AI痕迹"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "中文文章去AI味｜降AI痕迹｜公众号文案改写 · 器灵AI"
   display_name_en: "ToolSoul Chinese AI Humanizer"
   description_zh: "中文文章去AI味｜降AI痕迹｜公众号文案改写，一个 Skill 直接接入 Agent。为已有中文文章降低 AI 生成痕迹，同时保留原文段落和换行。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "创作效率"
   operation: "remove_ai"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=remove_ai"
+  canonical_url: "https://daniu7.cn/apis?api=remove_ai"
   keywords:
     - "中文文章去AI味"
     - "降AI痕迹"
@@ -136,7 +136,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=remove_ai)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=remove_ai)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

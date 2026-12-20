@@ -24,7 +24,7 @@ from urllib.parse import parse_qs, quote, unquote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
-BASE_URL = "https://toolsoul.daniu7.cn"
+BASE_URL = "https://daniu7.cn"
 CONFIG_PATH = Path(__file__).resolve().parents[1] / "config.json"
 CREDENTIAL_FILE = Path.home() / ".config/qiling/credentials.json"
 LEGACY_CREDENTIAL_FILE = Path.home() / ".config/qiling-humanize/credentials.json"

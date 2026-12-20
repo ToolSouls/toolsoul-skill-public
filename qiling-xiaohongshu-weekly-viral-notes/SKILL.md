@@ -6,7 +6,7 @@ displayName: "小红书七日爆款榜｜小红书周榜｜爆款笔记 · 器�
 description: "小红书七日爆款榜｜小红书周榜｜爆款笔记，一个 Skill 直接接入 Agent。查询小红书近七日爆款笔记榜单，可按日期和分类筛选。 它把查看小红书近七日爆款笔记、按日期查看周期榜单做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "小红书七日爆款榜｜小红书周榜｜爆款笔记，一个 Skill 直接接入 Agent。查询小红书近七日爆款笔记榜单，可按日期和分类筛选。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "小红书七日爆款榜"
   - "小红书周榜"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "小红书七日爆款榜｜小红书周榜｜爆款笔记 · 器灵AI"
   display_name_en: "ToolSoul Xiaohongshu Weekly Viral Notes"
   description_zh: "小红书七日爆款榜｜小红书周榜｜爆款笔记，一个 Skill 直接接入 Agent。查询小红书近七日爆款笔记榜单，可按日期和分类筛选。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "xhs_weekly_viral_notes"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=xhs_weekly_viral_notes"
+  canonical_url: "https://daniu7.cn/apis?api=xhs_weekly_viral_notes"
   keywords:
     - "小红书七日爆款榜"
     - "小红书周榜"
@@ -138,7 +138,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=xhs_weekly_viral_notes)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=xhs_weekly_viral_notes)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

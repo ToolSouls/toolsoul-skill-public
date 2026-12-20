@@ -1,13 +1,13 @@
 # 小红书爆款笔记洞察｜小红书选题｜笔记互动分析接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=xhs_viral_notes_insight)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://daniu7.cn/apis?api=xhs_viral_notes_insight)，在线目录核对日期：2026-11-30。
 
 ## 请求
 
 | 项目 | 值 |
 |---|---|
 | 方法 | POST |
-| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/call/xhs_viral_notes_insight` |
+| 地址 | `https://daniu7.cn/api/v1/open/call/xhs_viral_notes_insight` |
 | 鉴权 | 请求头 `x-api-key: <用户 API Key>` |
 | 内容类型 | `application/json` |
 | 调用方式 | 同步返回 |

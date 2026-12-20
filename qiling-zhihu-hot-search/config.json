@@ -5,5 +5,5 @@
   "endpoint": "/api/v1/open/call/zhihu_hot_search",
   "mode": "sync",
   "params": [],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=zhihu_hot_search"
+  "official_url": "https://daniu7.cn/apis?api=zhihu_hot_search"
 }

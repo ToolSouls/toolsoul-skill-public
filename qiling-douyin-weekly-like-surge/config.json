@@ -18,5 +18,5 @@
       "description": "榜单日期，格式 yyyy-MM-dd；不传默认前日。"
     }
   ],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=douyin_weekly_like_surge"
+  "official_url": "https://daniu7.cn/apis?api=douyin_weekly_like_surge"
 }

@@ -1,13 +1,13 @@
 # 小红书每日爆款榜｜小红书日榜｜笔记选题接口参考
 
-来源：[器灵 API 文档](https://toolsoul.daniu7.cn/apis?api=xhs_daily_viral_notes)，在线目录核对日期：2026-11-30。
+来源：[器灵 API 文档](https://daniu7.cn/apis?api=xhs_daily_viral_notes)，在线目录核对日期：2026-11-30。
 
 ## 请求
 
 | 项目 | 值 |
 |---|---|
 | 方法 | POST |
-| 地址 | `https://toolsoul.daniu7.cn/api/v1/open/call/xhs_daily_viral_notes` |
+| 地址 | `https://daniu7.cn/api/v1/open/call/xhs_daily_viral_notes` |
 | 鉴权 | 请求头 `x-api-key: <用户 API Key>` |
 | 内容类型 | `application/json` |
 | 调用方式 | 同步返回 |

@@ -6,7 +6,7 @@ displayName: "公众号10W+文章｜十万加爆文库｜选题对标 · 器灵A
 description: "公众号10W+文章｜十万加爆文库｜选题对标，一个 Skill 直接接入 Agent。按内容分类和日期获取公众号 10W+ 阅读文章推荐，单次跨度不超过 60 天。 它把查找指定分类的公众号 10W+ 文章、做公众号标题和选题对标做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "公众号10W+文章｜十万加爆文库｜选题对标，一个 Skill 直接接入 Agent。按内容分类和日期获取公众号 10W+ 阅读文章推荐，单次跨度不超过 60 天。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "公众号10W+文章"
   - "十万加爆文库"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "公众号10W+文章｜十万加爆文库｜选题对标 · 器灵AI"
   display_name_en: "ToolSoul WeChat 100k+ Article Finder"
   description_zh: "公众号10W+文章｜十万加爆文库｜选题对标，一个 Skill 直接接入 Agent。按内容分类和日期获取公众号 10W+ 阅读文章推荐，单次跨度不超过 60 天。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "wechat_10w_articles"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles"
+  canonical_url: "https://daniu7.cn/apis?api=wechat_10w_articles"
   keywords:
     - "公众号10W+文章"
     - "十万加爆文库"
@@ -140,7 +140,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=wechat_10w_articles)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

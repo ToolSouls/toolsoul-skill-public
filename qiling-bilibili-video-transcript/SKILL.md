@@ -6,7 +6,7 @@ displayName: "B站视频文案提取｜B站视频转文字｜时间戳字幕 · 
 description: "B站视频文案提取｜B站视频转文字｜时间戳字幕，一个 Skill 直接接入 Agent。提交 B 站视频链接，异步提取完整文案和带时间戳的分句。 它把提取 B 站视频完整文案、获取带时间戳的分句做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "B站视频文案提取｜B站视频转文字｜时间戳字幕，一个 Skill 直接接入 Agent。提交 B 站视频链接，异步提取完整文案和带时间戳的分句。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "B站视频文案提取"
   - "B站视频转文字"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "B站视频文案提取｜B站视频转文字｜时间戳字幕 · 器灵AI"
   display_name_en: "ToolSoul Bilibili Video Transcript"
   description_zh: "B站视频文案提取｜B站视频转文字｜时间戳字幕，一个 Skill 直接接入 Agent。提交 B 站视频链接，异步提取完整文案和带时间戳的分句。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "文案提取"
   operation: "video_copy_bilibili"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=video_copy_bilibili"
+  canonical_url: "https://daniu7.cn/apis?api=video_copy_bilibili"
   keywords:
     - "B站视频文案提取"
     - "B站视频转文字"
@@ -136,7 +136,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=video_copy_bilibili)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=video_copy_bilibili)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

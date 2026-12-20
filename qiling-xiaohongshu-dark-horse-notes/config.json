@@ -18,5 +18,5 @@
       "description": "榜单日期，格式 yyyy-MM-dd，最多查询最近 30 天。"
     }
   ],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=xhs_dark_horse_notes"
+  "official_url": "https://daniu7.cn/apis?api=xhs_dark_horse_notes"
 }

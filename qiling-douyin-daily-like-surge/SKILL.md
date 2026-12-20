@@ -6,7 +6,7 @@ displayName: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题 · �
 description: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题，一个 Skill 直接接入 Agent。查询抖音每日点赞飙升作品榜，可按内容分类和日期查看。 它把查看抖音每日点赞飙升作品、按内容分类研究高增速视频做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题，一个 Skill 直接接入 Agent。查询抖音每日点赞飙升作品榜，可按内容分类和日期查看。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "抖音每日点赞飙升榜"
   - "抖音日榜"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题 · 器灵AI"
   display_name_en: "ToolSoul Douyin Daily Like Surge"
   description_zh: "抖音每日点赞飙升榜｜抖音日榜｜短视频选题，一个 Skill 直接接入 Agent。查询抖音每日点赞飙升作品榜，可按内容分类和日期查看。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "douyin_daily_like_surge"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=douyin_daily_like_surge"
+  canonical_url: "https://daniu7.cn/apis?api=douyin_daily_like_surge"
   keywords:
     - "抖音每日点赞飙升榜"
     - "抖音日榜"
@@ -138,7 +138,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_like_surge)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=douyin_daily_like_surge)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

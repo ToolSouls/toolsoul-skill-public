@@ -6,7 +6,7 @@ displayName: "抖音每日热门作品榜｜抖音热门视频｜分类榜单 ·
 description: "抖音每日热门作品榜｜抖音热门视频｜分类榜单，一个 Skill 直接接入 Agent。按内容分类和日期范围查询抖音每日热门作品榜。 它把按分类查看抖音每日热门作品、比较日期范围内的热门视频做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "抖音每日热门作品榜｜抖音热门视频｜分类榜单，一个 Skill 直接接入 Agent。按内容分类和日期范围查询抖音每日热门作品榜。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "抖音每日热门作品榜"
   - "抖音热门视频"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "抖音每日热门作品榜｜抖音热门视频｜分类榜单 · 器灵AI"
   display_name_en: "ToolSoul Douyin Daily Popular Videos"
   description_zh: "抖音每日热门作品榜｜抖音热门视频｜分类榜单，一个 Skill 直接接入 Agent。按内容分类和日期范围查询抖音每日热门作品榜。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "爆款内容"
   operation: "douyin_daily_popular_videos"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos"
+  canonical_url: "https://daniu7.cn/apis?api=douyin_daily_popular_videos"
   keywords:
     - "抖音每日热门作品榜"
     - "抖音热门视频"
@@ -140,7 +140,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=douyin_daily_popular_videos)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

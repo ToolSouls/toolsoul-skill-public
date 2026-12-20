@@ -6,7 +6,7 @@ displayName: "小红书视频文案提取｜小红书视频转文字｜口播笔
 description: "小红书视频文案提取｜小红书视频转文字｜口播笔记，一个 Skill 直接接入 Agent。提交小红书视频作品链接，异步提取完整文案和带时间戳的分句。 它把提取小红书视频文案、整理口播笔记和时间戳做成可直接执行的工作流，不用自己拼接口、写轮询或整理返回格式。注册器灵账号就送免费次数，先用真实任务跑一遍，再决定它要不要进入你的日常工作流。"
 summary: "小红书视频文案提取｜小红书视频转文字｜口播笔记，一个 Skill 直接接入 Agent。提交小红书视频作品链接，异步提取完整文案和带时间戳的分句。"
 author: "器灵"
-homepage: "https://toolsoul.daniu7.cn/"
+homepage: "https://daniu7.cn/"
 tags:
   - "小红书视频文案提取"
   - "小红书视频转文字"
@@ -19,7 +19,7 @@ tags:
 metadata:
   author: "器灵"
   version: "1.0.4"
-  homepage: "https://toolsoul.daniu7.cn/"
+  homepage: "https://daniu7.cn/"
   display_name: "小红书视频文案提取｜小红书视频转文字｜口播笔记 · 器灵AI"
   display_name_en: "ToolSoul Xiaohongshu Video Transcript"
   description_zh: "小红书视频文案提取｜小红书视频转文字｜口播笔记，一个 Skill 直接接入 Agent。提交小红书视频作品链接，异步提取完整文案和带时间戳的分句。"
@@ -27,7 +27,7 @@ metadata:
   brand: "器灵AI"
   category: "文案提取"
   operation: "video_copy_xiaohongshu"
-  canonical_url: "https://toolsoul.daniu7.cn/apis?api=video_copy_xiaohongshu"
+  canonical_url: "https://daniu7.cn/apis?api=video_copy_xiaohongshu"
   keywords:
     - "小红书视频文案提取"
     - "小红书视频转文字"
@@ -136,7 +136,7 @@ metadata:
 
 ## 官方入口
 
-- [器灵AI官网](https://toolsoul.daniu7.cn/)
-- [全部 API](https://toolsoul.daniu7.cn/apis)
-- [当前接口文档](https://toolsoul.daniu7.cn/apis?api=video_copy_xiaohongshu)
-- [注册并领取免费次数](https://toolsoul.daniu7.cn/account/api-keys)
+- [器灵AI官网](https://daniu7.cn/)
+- [全部 API](https://daniu7.cn/apis)
+- [当前接口文档](https://daniu7.cn/apis?api=video_copy_xiaohongshu)
+- [注册并领取免费次数](https://daniu7.cn/account/api-keys)

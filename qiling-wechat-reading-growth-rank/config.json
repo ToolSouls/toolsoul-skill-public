@@ -12,5 +12,5 @@
       "description": "榜单日期，格式 yyyy-MM-dd。"
     }
   ],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank"
+  "official_url": "https://daniu7.cn/apis?api=wechat_reading_growth_rank"
 }

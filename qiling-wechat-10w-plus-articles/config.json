@@ -24,5 +24,5 @@
       "description": "结束日期，格式 yyyy-MM-dd，查询跨度不超过 60 天。"
     }
   ],
-  "official_url": "https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles"
+  "official_url": "https://daniu7.cn/apis?api=wechat_10w_articles"
 }
